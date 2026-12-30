@@ -1,0 +1,30 @@
+:root{--bg:#120404;--panel:#1f0909;--accent:#fbbf24;--text:#fef2f2;--muted:#d6bcbc;--line:#451212;--gold:#f59e0b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,sans-serif;line-height:1.7}
+header{position:sticky;top:0;z-index:20;background:#120404f2;border-bottom:1px solid var(--line);padding:12px 4%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--accent);font-size:22px;font-weight:800;text-decoration:none}
+.logo{width:40px;height:40px;border-radius:10px;object-fit:contain}
+nav{display:flex;flex-wrap:wrap;gap:12px}
+nav a{color:var(--accent);text-decoration:none;font-weight:700;font-size:14px}
+main{max-width:1040px;margin:auto;padding:32px 18px 72px}
+.eyebrow{display:inline-block;border:1px solid var(--gold);border-radius:30px;padding:6px 14px;color:var(--accent);background:#2b0909;font-size:12px;font-weight:700}
+h1{font-size:clamp(26px,5vw,42px);color:#fff;margin:16px 0 12px}
+h2{color:var(--accent);margin:28px 0 12px}
+h3{color:#fde68a;margin:0 0 8px}
+p,li{color:var(--muted)}
+.actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:20px 0}
+.action{display:flex;justify-content:center;align-items:center;padding:14px 16px;border-radius:14px;border:1px solid var(--gold);color:var(--accent);text-decoration:none;font-weight:800;background:#240808;text-align:center}
+.primary-tej7{color:#fff;background:linear-gradient(110deg,#dc2626,#991b1b)}
+.primary-in7{color:#120404;background:linear-gradient(110deg,#fbbf24,#d97706);border:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card a{color:var(--accent);text-decoration:none}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);margin:16px 0}
+td,th{padding:12px;border-bottom:1px solid var(--line);text-align:left}
+th{background:#2d0a0a;color:var(--accent)}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.faq summary{cursor:pointer;color:var(--accent);font-weight:700}
+.cta-box{background:linear-gradient(145deg,#2b0808,#170404);border:1px solid var(--gold);border-radius:16px;padding:24px;margin:32px 0;text-align:center}
+footer{border-top:1px solid var(--line);padding:28px 14px;text-align:center;color:var(--muted);background:#0a0202}
+footer a{color:var(--accent);text-decoration:none;margin:0 8px}
+@media(max-width:768px){.grid{grid-template-columns:1fr}}
