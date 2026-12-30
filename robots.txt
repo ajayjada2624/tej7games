@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tej7.games/sitemap.xml
